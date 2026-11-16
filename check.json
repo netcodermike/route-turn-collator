@@ -1,0 +1,16 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "turns": [
+      20,
+      80,
+      -5,
+      -180
+    ],
+    "rightTurns": 2,
+    "reversals": 1
+  }
+}
