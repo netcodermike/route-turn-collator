@@ -20,3 +20,11 @@ Supply two or more bearings in degrees, clockwise from north. The shortest signe
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `totalTurnDegrees`
+
+Cumulative absolute heading change in degrees, counting reversals as 180 degrees.
+
+Each JSON object must use unique field names, including nested records.
+
+Turns are rounded to six decimal places before classification. A rounded half turn is always reported as -180.
